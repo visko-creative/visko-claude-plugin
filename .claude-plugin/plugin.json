@@ -1,0 +1,26 @@
+{
+  "name": "visko",
+  "displayName": "VISKO",
+  "version": "1.0.0",
+  "description": "Print banners, signs, posters, flyers, business cards, stickers and vinyl in Australia from Claude. Get a price and a file check, then pay on visko.com.au. A person checks your file before it prints.",
+  "author": {
+    "name": "VISKO",
+    "url": "https://visko.com.au"
+  },
+  "homepage": "https://visko.com.au",
+  "repository": "https://github.com/visko-creative/visko-claude-plugin",
+  "license": "MIT",
+  "keywords": [
+    "printing",
+    "print shop",
+    "australia",
+    "flyers",
+    "banners",
+    "signs"
+  ],
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://visko.com.au/connect/claude",
+  "supportUrl": "https://visko.com.au/contact",
+  "privacyPolicyUrl": "https://visko.com.au/privacy",
+  "termsOfServiceUrl": "https://visko.com.au/terms"
+}
