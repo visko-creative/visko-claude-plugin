@@ -2,7 +2,7 @@
   "mcpServers": {
     "visko": {
       "type": "http",
-      "url": "https://visko.com.au/mcp"
+      "url": "https://visko.com.au/mcp/claude"
     }
   }
 }

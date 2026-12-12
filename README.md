@@ -4,7 +4,7 @@ Print banners, signs, posters, flyers, business cards, stickers and adhesive vin
 
 ## What's in it
 
-- **VISKO's connector** at `https://visko.com.au/mcp` (no sign-in): the catalogue, prices, the upload box and file checks, quotes and order status.
+- **VISKO's connector** at `https://visko.com.au/mcp/claude` (no sign-in): the catalogue, prices, the upload box and file checks, quotes and order status.
 - **Two skills** that walk Claude through it:
   - `send-to-print`: from what you want printed to a quote you pay on visko.com.au.
   - `print-price`: prices and the right product, size and material, no file needed.
@@ -36,4 +36,4 @@ VISKO's tools never ask for your name, email or address; you enter your delivery
 
 ## Official source
 
-VISKO publishes this plugin only from this repository, and its connector is always `https://visko.com.au/mcp`. A copy with any other connector address isn't VISKO's. To report a security problem, see the [security policy](https://github.com/visko-creative/visko-claude-plugin/security/policy).
+VISKO publishes this plugin only from this repository, and its connector is always `https://visko.com.au/mcp/claude`. A copy with any other connector address isn't VISKO's. To report a security problem, see the [security policy](https://github.com/visko-creative/visko-claude-plugin/security/policy).

@@ -1,6 +1,6 @@
 # Security policy
 
-This repository is VISKO's Claude plugin. Its connector is VISKO's MCP server at `https://visko.com.au/mcp`. This policy covers that server and the latest version of the plugin.
+This repository is VISKO's Claude plugin. Its connector is VISKO's MCP server at `https://visko.com.au/mcp/claude`. This policy covers that server and the latest version of the plugin.
 
 ## Reporting a vulnerability
 
