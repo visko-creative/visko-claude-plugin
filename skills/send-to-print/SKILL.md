@@ -1,6 +1,6 @@
 ---
 name: send-to-print
-description: "Send a design to print with VISKO, an Australian print shop. Use it when the customer wants VISKO to print something they have or will make: find the product, get a GST-inclusive price, check their print file and create a quote they pay on visko.com.au."
+description: "Send a design to print with VISKO, an Australian print shop. Use it when the customer wants VISKO to print something they have or will make: find the product, get a price, check their print file and create a quote they pay on visko.com.au."
 ---
 
 # Sending a design to print with VISKO
