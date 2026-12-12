@@ -1,0 +1,6 @@
+{
+  "name": "visko",
+  "owner": { "name": "VISKO", "url": "https://visko.com.au" },
+  "description": "Print prices, file checks and quotes from VISKO, an Australian print shop.",
+  "plugins": [{ "name": "visko", "source": "./" }]
+}

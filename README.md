@@ -11,7 +11,14 @@ Print banners, signs, posters, flyers, business cards, stickers and adhesive vin
 
 ## How to use it
 
-On claude.ai and in Cowork, add the plugin, then connect VISKO from the plugin's Connectors tab. In Claude Code, VISKO connects with the plugin. Then ask, for example:
+On claude.ai and in Cowork, add the plugin, then connect VISKO from the plugin's Connectors tab. In Claude Code, install it with these two commands. VISKO connects once it's installed:
+
+```
+claude plugin marketplace add visko-creative/visko-claude-plugin
+claude plugin install visko@visko
+```
+
+Then ask, for example:
 
 - "How much is one 760 × 1220 mm blockout PVC banner, delivered to Melbourne 3000?"
 - "What do 1,000 double-sided A5 flyers cost?"
@@ -26,3 +33,7 @@ The plugin runs nothing on your computer. Claude sends VISKO's tools what you're
 Your print file doesn't pass through Claude: the upload box or upload page sends it straight to VISKO's file storage (Vercel Blob, Sydney). When you upload, VISKO sees your own network address and uses it to limit uploads and reviews. Claude sees the check results, which can quote text from your file, such as a font name or a line of text that's too small. After a preflight review, it also gets links to marked-up previews of each page, which work for an hour.
 
 VISKO's tools never ask for your name, email or address; you enter your delivery address when you pay on visko.com.au. [Privacy policy](https://visko.com.au/privacy) · [Terms of sale](https://visko.com.au/terms) · [Contact](https://visko.com.au/contact)
+
+## Official source
+
+VISKO publishes this plugin only from this repository, and its connector is always `https://visko.com.au/mcp`. A copy with any other connector address isn't VISKO's. To report a security problem, see the [security policy](https://github.com/visko-creative/visko-claude-plugin/security/policy).
